@@ -22,7 +22,8 @@ class PostListView(ListView):
             queryset = queryset.filter(tags__in=[self.tag])
         else:
             self.tag = None
-            return queryset
+        
+        return queryset
     
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
